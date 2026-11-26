@@ -1,0 +1,31 @@
+texto,categoria,urgencia
+"Meu computador nao liga mais depois que acabou a energia no escritorio",Hardware,Alta
+"O monitor secundario fica piscando e apagando a tela toda hora",Hardware,Media
+"Preciso trocar o mouse porque o botao esquerdo esta falhando",Hardware,Baixa
+"A impressora do financeiro esta atolando papel e fazendo barulho estranho",Hardware,Media
+"O teclado do notebook derramou cafe e varias teclas pararam de funcionar",Hardware,Alta
+"Solicito um suporte para erguer o monitor na minha mesa",Hardware,Baixa
+"Notebook superaquecendo e desligando sozinho durante reunioes",Hardware,Alta
+"Cabo de forca do computador esta com mau contato",Hardware,Media
+"Estou completamente sem acesso a internet no meu setor inteiro",Redes,Alta
+"A conexao VPN cai a cada cinco minutos quando trabalho de casa",Redes,Alta
+"O sinal do Wi-Fi na sala de reunioes esta muito fraco e lento",Redes,Media
+"Preciso liberar acesso a um site externo bloqueado pelo firewall",Redes,Baixa
+"Nao consigo acessar a pasta compartilhada da rede interna",Redes,Media
+"Sistema de telefonia IP fora do ar em todo o andar",Redes,Alta
+"Gostaria de solicitar um ponto de rede adicional na baia 4",Redes,Baixa
+"A internet esta oscilando bastante desde ontem a tarde",Redes,Media
+"O sistema ERP travou e nao deixa emitir nenhuma nota fiscal",Software,Alta
+"Preciso instalar o leitor de PDF e o pacote Office na maquina nova",Software,Baixa
+"O navegador fecha sozinho toda vez que abro o portal do cliente",Software,Media
+"Erro critico no banco de dados ao tentar salvar o fechamento mensal",Software,Alta
+"Gostaria de atualizar a versao do meu editor de planilhas",Software,Baixa
+"O aplicativo de mensagens internas nao esta sincronizando as notificacoes",Software,Media
+"Tela azul no Windows logo apos a atualizacao automatica",Software,Alta
+"Solicito instalacao do software de edicao de imagens",Software,Baixa
+"Esqueci minha senha de rede e minha conta foi bloqueada apos tentativas",Acessos,Alta
+"Preciso criar login e e-mail corporativo para um novo estagiario",Acessos,Baixa
+"Nao tenho permissao para visualizar os relatorios da gerencia",Acessos,Media
+"Minha senha vai expirar amanha e nao consigo alterar pelo painel",Acessos,Media
+"Urgente preciso de acesso ao sistema de pagamentos para liberar folha",Acessos,Alta
+"Solicito revogacao de acesso de um colaborador desligado",Acessos,Media
