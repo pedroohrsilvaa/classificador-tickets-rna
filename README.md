@@ -7,6 +7,9 @@
 
 Protótipo acadêmico desenvolvido para a disciplina de **Inteligência Artificial / Redes Neurais Artificiais** do curso de **Ciência da Computação**. O sistema automatiza a triagem inicial de chamados de suporte técnico a partir de descrições em linguagem natural, classificando simultaneamente a **categoria do problema** e o **nível de urgência**.
 
+## Apresentação (Prezi)
+* **Link dos slides:** [Acessar apresentação no Prezi](https://prezi.com/page/34xuZiw8DEeY7KkqHgGBsV/classificador-autom%C3%A1tico-de-tickets-de-suporte-com-redes-neurais?referral_token=h85QvElnB3FN)
+
 ---
 
 ## 1. Contextualização e Justificativa
