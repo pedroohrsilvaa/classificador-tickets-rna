@@ -7,6 +7,12 @@
 
 Protótipo acadêmico desenvolvido para a disciplina de **Inteligência Artificial / Redes Neurais Artificiais** do curso de **Ciência da Computação**. O sistema automatiza a triagem inicial de chamados de suporte técnico a partir de descrições em linguagem natural, classificando simultaneamente a **categoria do problema** e o **nível de urgência**.
 
+## Artigo Científico (Padrão SBC)
+
+A fundamentação teórica, metodologia, arquitetura detalhada e análise crítica dos resultados deste projeto estão documentadas no artigo científico formatado segundo as normas da Sociedade Brasileira de Computação (SBC):
+
+* 📄 **[Acessar Artigo Científico Completo (PDF)](artigo/artigo_sbc_classificador_tickets.pdf)**
+
 ## Apresentação (Prezi)
 * **Link dos slides:** [Acessar apresentação no Prezi](https://prezi.com/page/34xuZiw8DEeY7KkqHgGBsV/classificador-autom%C3%A1tico-de-tickets-de-suporte-com-redes-neurais?referral_token=h85QvElnB3FN)
 
